@@ -1522,7 +1522,7 @@ types RiteCreationWindow
 				addcolumn = 120
 				addrow = 160
 
-				datamodel_wrap = 5
+				datamodel_wrap = 4
 				flipdirection = yes
 
 				datamodel = "[TenetGroupItem.GetTenets]"
